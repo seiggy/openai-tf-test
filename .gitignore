@@ -1,0 +1,42 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform.lock.hcl
+terraform.tfplan
+*.tfplan
+
+# Local files
+*.local
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Test outputs
+tests/*.json
+tests/*.txt
+pre_*.json
+post_*.json
+*_outputs.json
+baseline.json
+upgraded.json
+
+# Backup files
+*.backup
+*.bak
+
+tests/outputs/

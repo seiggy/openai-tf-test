@@ -1,0 +1,23 @@
+# terraform.tfvars.example - Sample configuration
+# Copy this file to terraform.tfvars and update with your values
+# DO NOT commit terraform.tfvars to version control
+
+# Required Variables
+subscription_id        = "00000000-0000-0000-0000-000000000000" # Get with: az account show --query id -o tsv
+resource_group_name    = "rg-openai-test"
+location               = "eastus"
+cognitive_account_name = "tftest-openai-dev-eastus-001"
+
+# Optional Variables
+sku_name = "S0"
+kind     = "OpenAI" # Change to "AIServices" for upgrade testing
+
+tags = {
+  Environment = "test"
+  Project     = "openai-upgrade-validation"
+  Owner       = "your-email@example.com"
+  Purpose     = "reproducible-test-case"
+  ManagedBy   = "terraform"
+}
+
+public_network_access_enabled = true
